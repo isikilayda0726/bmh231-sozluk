@@ -1,1 +1,27 @@
-
+[
+  {
+    "terim": "HTML",
+    "tanim": "Web sayfalarının iskeletini ve içerik yapısını tanımlayan işaretleme dili.",
+    "ornek": "<main> ve <header> gibi etiketlerle sayfa bölümlemesi yapmak."
+  },
+  {
+    "terim": "DOM",
+    "tanim": "Tarayıcının HTML belgesini ağaç yapısında temsil ettiği programlama arayüzü.",
+    "ornek": "JavaScript ile sayfadaki bir öğenin metnini veya stilini dinamik değiştirmek."
+  },
+  {
+    "terim": "Fetch API",
+    "tanim": "Tarayıcıdan ağ üzerinden asenkron HTTP istekleri atıp yanıt almak için kullanılan modern arayüz.",
+    "ornek": "Sayfa yenilenmeden sunucudan JSON formatında arama sonucu çekmek."
+  },
+  {
+    "terim": "HTTP Durum Kodu (200 OK)",
+    "tanim": "İstemcinin gönderdiği HTTP isteğinin sunucu tarafından başarıyla işlendiğini gösteren durum kodu.",
+    "ornek": "Network sekmesinde sayfa veya API isteğinin yeşil 200 status ile dönmesi."
+  },
+  {
+    "terim": "JSON",
+    "tanim": "Veri alışverişinde sık kullanılan, anahtar-değer yapısına dayalı hafif metin formatı.",
+    "ornek": "Arama veya API yanıtlarının yapılandırılmış dizi ve nesneler olarak taşınması."
+  }
+]
